@@ -1,0 +1,17 @@
+@font-face {
+	font-family: "Departure Mono";
+	src: url("res/DepartureMono-Regular.woff2") format('woff2'),
+		 url("res/DepartureMono-Regular.woff") format('woff'),
+}
+
+body {
+	background: #121212;
+	color: #f9f9f9;
+	height: 100%;
+	margin: 0;
+}
+
+canvas {
+	image-rendering: pixelated;
+	border: 1px dashed #404040;
+}
